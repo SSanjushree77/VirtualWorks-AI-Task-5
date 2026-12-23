@@ -1,8 +1,8 @@
-\# Spam Detection Web App
+# Spam Detection Web App
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,7 +14,7 @@ The project deploys an SMS spam classification model as an interactive web appli
 
 
 
-\## Objectives
+## Objectives
 
 
 
@@ -30,7 +30,7 @@ The project deploys an SMS spam classification model as an interactive web appli
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
@@ -48,7 +48,7 @@ The project deploys an SMS spam classification model as an interactive web appli
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -66,7 +66,7 @@ The dataset contains labelled SMS messages belonging to two categories:
 
 
 
-\## Project Workflow
+## Project Workflow
 
 
 
@@ -88,11 +88,11 @@ The dataset contains labelled SMS messages belonging to two categories:
 
 
 
-\## Model Card
+## Model Card
 
 
 
-\### Model Name
+### Model Name
 
 
 
@@ -100,7 +100,7 @@ SMS Spam Detection Model
 
 
 
-\### Model Purpose
+### Model Purpose
 
 
 
@@ -108,7 +108,7 @@ To classify text messages as spam or ham for educational and demonstration purpo
 
 
 
-\### Input
+### Input
 
 
 
@@ -116,7 +116,7 @@ A text message containing up to 1,000 characters.
 
 
 
-\### Output
+### Output
 
 
 
@@ -128,7 +128,7 @@ A text message containing up to 1,000 characters.
 
 
 
-\### Model Performance
+### Model Performance
 
 
 
@@ -158,7 +158,7 @@ Weighted Average F1-Score: 98.7%
 
 
 
-\### Known Limitations
+### Known Limitations
 
 
 
@@ -174,7 +174,7 @@ Weighted Average F1-Score: 98.7%
 
 
 
-\### Intended Use
+### Intended Use
 
 
 
@@ -188,7 +188,7 @@ Weighted Average F1-Score: 98.7%
 
 
 
-\### Where It Should Not Be Used
+### Where It Should Not Be Used
 
 
 
@@ -202,7 +202,7 @@ Weighted Average F1-Score: 98.7%
 
 
 
-\## Application Features
+## Application Features
 
 
 
@@ -220,7 +220,7 @@ Weighted Average F1-Score: 98.7%
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -250,7 +250,7 @@ Spam-Detection-Web-App/
 
 
 
-\## Installation and Execution
+## Installation and Execution
 
 
 
@@ -294,11 +294,11 @@ Open the URL displayed in the terminal to access the application.
 
 
 
-\## Application Screenshots
+## Application Screenshots
 
 
 
-\### Valid Input
+### Valid Input
 
 
 
@@ -306,11 +306,10 @@ The application successfully classifies a sample fraudulent promotional message 
 
 
 
-!\[Valid Input](screenshots/valid\_input.png)
+![Valid Input](valid_input.png)
 
 
-
-\### Invalid Input
+### Invalid Input
 
 
 
@@ -318,11 +317,10 @@ When an empty message is submitted, the application displays a helpful validatio
 
 
 
-!\[Invalid Input](screenshots/invalid\_input.png)
+![Invalid Input](invalid_input.png)
 
 
-
-\## Conclusion
+## Conclusion
 
 
 
@@ -334,7 +332,7 @@ The model achieved 98.7% accuracy on the test dataset. The application also demo
 
 
 
-\## Acknowledgements
+## Acknowledgements
 
 
 
@@ -342,7 +340,7 @@ VirtualWorks AI \& Machine Learning Internship for providing the project resourc
 
 
 
-\## Internship Details
+## Internship Details
 
 
 
